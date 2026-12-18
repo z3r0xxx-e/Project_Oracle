@@ -21,7 +21,7 @@ git clone https://github.com/z3r0xxx-e/Project_Oracle
 ### 📁 SYSTEM SPECIFICATION
 *   **Target Core:** `/first/`
 *   **Structure Map:** `PROJECT_ARCHITECTURE.txt`
-*   **Security Level:** Medium/High
+*   **Security Level:** Low/Medium
 
 ---
 
